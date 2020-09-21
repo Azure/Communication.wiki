@@ -1,7 +1,7 @@
 Welcome to the Communication wiki!
 
 The page intents to answer common questions in:
-- Voice/Video
+- [Voice and Video](https://github.com/Azure/Communication/wiki/Voice-and-Video-WiKi)
 - PSTN/SMS
 - Chat
 - Authentication
