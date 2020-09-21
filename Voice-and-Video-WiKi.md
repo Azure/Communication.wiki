@@ -1,4 +1,4 @@
-## # Questions and answers
+## Questions and answers
 
 
 **Question:** What video standards are supported? <br>
