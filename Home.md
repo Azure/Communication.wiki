@@ -5,7 +5,7 @@ The page intents to answer common questions in:
 - [PSTN/SMS](https://github.com/Azure/Communication/wiki/PSTN-SMS)
 - Chat
 - Authentication
-- Compliance
+- [Compliance](https://github.com/Azure/Communication/wiki/Compliance)
 
 Please keep providing feedback as it serves as the input for WiKi
 
