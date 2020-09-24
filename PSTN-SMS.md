@@ -4,4 +4,4 @@
 **Answer:** The call will not be connected. **No emergency calling with Azure Communication Services** -- Azure Communication Services' outbound voice calling services cannot be used for contacting emergency services.  You should maintain traditional telephone service for placing emergency calls.
 
 **Question:** Do you plan to introduce ability to bring your own carrier aka Direct Routing for Teams? <br>
-**Answer:** Yes, we are working on the Direct Routing like interface for the Azure Communication services in year 2021
+**Answer:** Yes, we are working on the Direct Routing like interface for the Azure Communication services in 2021
