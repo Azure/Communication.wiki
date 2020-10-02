@@ -6,5 +6,5 @@
 **Question:** Do you plan to introduce ability to bring your own carrier aka Direct Routing for Teams? <br>
 **Answer:** Yes, we are working on the Direct Routing like interface for the Azure Communication services in 2021
 
-**Question:** Do you have a detailed PSTN pricing spreadsheet?
+**Question:** Do you have a detailed PSTN pricing spreadsheet? <br>
 **Answer:** Yes, [here's the link](https://github.com/Azure/Communication/blob/master/pricing/communication-services-pstn-rates.csv).
